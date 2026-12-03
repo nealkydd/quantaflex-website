@@ -10,7 +10,7 @@
   const workflows = {
     platform: { x:-30, y:45, text:'One focused desktop platform for the jobs that usually send you looking for another app.', href:'/downloads.html', label:'Explore Quantaflex' },
     flexcam: { x:-18, y:-62, text:'Edit, format, and prepare social video without passing the work through a chain of disconnected tools.', href:'/features/flexcam', label:'Explore FlexCam' },
-    cam2cam: { x:-18, y:118, text:'Private, direct video calls with a clear room-code flow and no meeting-platform clutter.', href:'/features/cam2cam', label:'Explore Cam2Cam' },
+    flexcall: { x:-18, y:118, text:'Private, direct video calls with a clear room-code flow and no meeting-platform clutter.', href:'/features/flexcall', label:'Explore FlexCall' },
     learning: { x:72, y:28, text:'Present slides, guide tutorials, and keep the teaching experience in one focused space.', href:'/features/pro-online-learning', label:'Explore Pro Learning' },
     encoder: { x:-108, y:28, text:'Prepare media precisely with high-quality encoding options that live beside the rest of your workflow.', href:'/features/advanced-encoder', label:'Explore Advanced Encoder' },
     kineplex: { x:-18, y:208, text:'Give local media the home-cinema treatment, with robust playback that keeps your files on your machine.', href:'/features/kineplex', label:'Explore Kineplex' },

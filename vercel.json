@@ -1,1 +1,21 @@
-{"buildCommand":"node scripts/build-manual.cjs","outputDirectory":"."}
+{
+  "buildCommand": "node scripts/build-manual.cjs",
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/features/cam2cam",
+      "destination": "/features/flexcall",
+      "permanent": true
+    },
+    {
+      "source": "/features/cam2cam/",
+      "destination": "/features/flexcall",
+      "permanent": true
+    },
+    {
+      "source": "/assets/share/cam2cam.jpg",
+      "destination": "/assets/share/flexcall.jpg",
+      "permanent": true
+    }
+  ]
+}
